@@ -1,5 +1,11 @@
 # Multi-Agent Loan Decision Assistant
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
+![LangGraph](https://img.shields.io/badge/LangGraph-Multi--Agent-orange)
+![Claude](https://img.shields.io/badge/Claude-LLM-purple)
+![MySQL](https://img.shields.io/badge/MySQL-Database-blue)
+
 A production-oriented **Multi-Agent AI application** built using **LangGraph, Claude API, FastAPI, and MySQL** to simulate an explainable loan evaluation workflow.
 
 > **Note:** This is a learning project created to understand modern AI application architecture, agent orchestration, API development, and production-oriented software engineering practices. It is **not** intended to replace real banking decision systems.
